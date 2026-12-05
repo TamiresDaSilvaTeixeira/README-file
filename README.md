@@ -1,6 +1,7 @@
 # README-file
-Tamires Teixeira | Portfolio
-My interdisciplinary portfolio | Biology, Languages, Technology, Data Analysis &amp; Sustainability.
+Tamires Teixeira |
+My interdisciplinary portfolio 
+| Biology, Languages, Technology, Data Analysis &amp; Sustainability.
 
 Hello, world!
 Interdisciplinary student at UFABC
