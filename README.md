@@ -1,8 +1,8 @@
 # README-file
-My interdisciplinary portfolio | Biology, Languages, Technology, Data Analysis &amp; Sustainability.
 Tamires Teixeira | Portfolio
+My interdisciplinary portfolio | Biology, Languages, Technology, Data Analysis &amp; Sustainability.
 
-Hello, world! 👋
+Hello, world!
 Interdisciplinary student at UFABC
 
 About me | Sobre mim
@@ -13,6 +13,7 @@ Education | Formação
 - Biological Sciences – UFABC
 - Portuguese and English Languages – UniCesumar
 - Bachelor of Science and Technology – UFABC
+  
 Skills | Habilidades
 - Python
 - Excel
@@ -20,6 +21,7 @@ Skills | Habilidades
 - Canva
 - English and Portuguese
 - Scientific Communication
+  
 Projects | Projetos
 - Environmental Sustainability
 - Polar Sciences
